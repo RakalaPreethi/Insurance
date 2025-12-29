@@ -1,0 +1,111 @@
+/* Full page container */
+.App {
+  display: flex;
+  flex: 1;
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
+  background: #e0f0ff; /* light blueish background */
+  font-family: Arial, sans-serif;
+}
+
+/* Split container to allow form + image side by side */
+.container {
+  display: flex;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Left side: form */
+form {
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Form fieldset */
+fieldset {
+  display: flex;
+  flex-direction: column;
+  width: 480px;
+  border: none;
+}
+
+/* Labels bold */
+label {
+  margin-bottom: 8px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+/* Required marker */
+sup {
+  color: red;
+  top: -2px;
+  font-size: 95%;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+}
+
+/* Inputs and selects */
+input,
+select {
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  height: 36px;
+  padding: 0 8px;
+}
+
+/* Field wrapper */
+.Field {
+  position: relative;
+  padding-bottom: 24px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Error messages */
+.FieldError {
+  position: absolute;
+  bottom: -6px;
+  color: red;
+  font-size: 12px;
+}
+
+/* Buttons */
+button {
+  padding: 12px;
+  width: 240px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  background-color: darkblue;
+  color: white;
+  text-transform: uppercase;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 16px;
+}
+
+button:disabled,
+button[disabled] {
+  border: 1px solid #999999;
+  background-color: #cccccc;
+  color: #666666;
+  cursor: not-allowed;
+}
+
+/* Optional: make form and image side by side responsive */
+@media (max-width: 900px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .image-side {
+    width: 100%;
+    height: 200px;
+  }
+}
